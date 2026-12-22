@@ -38,7 +38,7 @@ jobs:
 
       - name: Run Renovate
         # The image itself rather than renovatebot/github-action, a wrapper.
-        uses: docker://ghcr.io/renovatebot/renovate:45.47.1@sha256:fa31fbeacf826308933f68530dbac64c0a5a794be7a749e5d7e0a827bbe05249
+        uses: docker://ghcr.io/renovatebot/renovate:45.49.1@sha256:b7a5489eed2c3db651fbbd34d01595831e48e81226e1d58c8882d26d67fd0f8c
         env:
           RENOVATE_TOKEN: ${{ steps.app-token.outputs.token }}
           RENOVATE_REPOSITORIES: ${{ github.repository }}
